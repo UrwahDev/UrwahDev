@@ -12,7 +12,7 @@ and a growing pile of Java and Kotlin for plugins and mods.
 ### now
 
 ```txt
-● zeroclient      full-stack client · next.js + node        private, in progress
+● zeroclient      minecraft client and launcher · next.js + node        private, in progress
 ○ learning        java, kotlin                              for plugins & mods
 ○ open to         collabs with minecraft devs               lunar client folks, say hi
 ```
@@ -27,7 +27,7 @@ and a growing pile of Java and Kotlin for plugins and mods.
 
 | | | |
 |:--|:--|--:|
-| **ZeroClient** | Full-stack client — React / Next.js on Node | [live ↗](https://urwahwajid.netlify.app/) |
+| **ZeroClient** | Minecraft client and launcher — React / Next.js on Node | [live ↗](https://urwahwajid.netlify.app/) |
 | **Plugins & mods** | Published on Modrinth | [modrinth ↗](https://modrinth.com/user/UrwahWajid) |
 
 ### say hi
